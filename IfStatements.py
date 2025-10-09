@@ -1,7 +1,7 @@
 """
 Lara Atanasova
 
-If Statemenbts assginment
+If Statements assignment
 """
 
 # Checking whether a triangle can be formed by the given value for the angles
@@ -16,13 +16,13 @@ else:
 # Checking whether a triangle is Equilateral, Isosceles or Scalene based on its angles
 if triAngle1 + triAngle3 + triAngle2 == 180:
     if triAngle1 == triAngle2 == triAngle3:
-        print("Triangle is equalateral")
+        print("Triangle is equilateral")
     elif triAngle1 == 90 or triAngle2 == 90 or triAngle3 == 90:
-        print("Your angle is a right angle triangle!")
+        print("Your triangle is a right angle triangle!")
     elif triAngle1 == triAngle2 or triAngle1 == triAngle3 or triAngle3 ==triAngle2:
         print("Triangle is Isosceles")
     elif triAngle1 != triAngle2 and triAngle1 != triAngle3 and triAngle2 != triAngle3:
-        print("Trianle is a scaline triangle")
+        print("Triangle is a scalene triangle")
 else:
     print("These angles do NOT PRODUCE A TRIANGLE")
 
@@ -35,7 +35,7 @@ elif userNum == 2:
 elif userNum == 3:
     print("Wednesday")
 elif userNum == 4:
-    print("Thurday")
+    print("Thursday")
 elif userNum == 5:
     print("Friday")
 elif userNum == 6:
@@ -43,12 +43,12 @@ elif userNum == 6:
 elif userNum == 7:
     print("Sunday")
 else:
-    print("THAT IS NOT BETWEEN 1 AND 7 YOU HEATHAN")
+    print("THAT IS NOT BETWEEN 1 AND 7 YOU HEATHEN")
 
 # read temperature in centigrade and display a suitable message according to temperature
-temp = int(input("Please enter a temprature in centigrade (between -100 and 100 degrees celcius): "))
+temp = int(input("Please enter a temperature in centigrade (between -100 and 100 degrees celsius): "))
 if temp < -100 or temp > 100:
-    print("THAT IS NOT IN CENTIGRDE YOU IDOIT!!!!!!!!!")
+    print("THAT IS NOT IN CENTIGRADE YOU IDIOT!!!!!!!!!")
 elif temp < 0 and temp > -100:
     print("That is FREEZEINGGG *BRRRRR*")
 elif temp > 0 and temp < 10:
@@ -56,20 +56,20 @@ elif temp > 0 and temp < 10:
 elif temp > 10 and temp < 20:
     print("C-cc-c-cold weather") 
 elif temp > 20 and temp < 30:
-    print("The temprature is normal today")
+    print("The temperature is normal today")
 elif temp > 30 and temp < 40:
     print("Its hot!")
 elif temp >= 40:
     print("ITS VERY HOT!!")
 
 # checking whether a character is an alphabet, digit or special character
-whatAmI = input("Please enter ONE single charachter: ")
+whatAmI = input("Please enter ONE single character: ")
 if whatAmI.isalpha():
-    print("This charachter is one found in the alphabet")
+    print("This character is one found in the alphabet")
 elif whatAmI.isnumeric():
-    print("This charachter is a number")
+    print("This character is a number")
 else:
-    print("This is a special charachter!")
+    print("This is a special character!")
 
 # reads any digit and displays corresponding word
 intToWords = int(input("Please enter number to see spelling: "))
@@ -97,7 +97,7 @@ elif intToWords == 9:
     print("Nine")
 
 
-# My mistake... I was able to isolate each number from it's coloum so im keeping it! (for future referance)
+# My mistake... I was able to isolate each number from it's column so im keeping it! (for future reference)
 # ones = intToWords % 10;
 # tens = (intToWords % 100) // 10;
 # hundreds = (intToWords % 1000) // 100;
@@ -119,7 +119,7 @@ if monthAsInt < 1 or monthAsInt > 12:
 elif monthAsInt == 1:
     print(f"January {{monthAsInt}}")
 elif monthAsInt == 2:
-    print(f"Febuary {{monthAsInt}}")
+    print(f"February {{monthAsInt}}")
 elif monthAsInt == 3:
     print(f"March {{monthAsInt}}")
 elif monthAsInt == 4:
