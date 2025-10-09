@@ -11,18 +11,18 @@ triAngle3 = int(input("Please write the third angle: "))
 if triAngle1 + triAngle3 + triAngle2 != 180:
     print("That is not a TRIANGLE")
 else:
-    print("Triangle is REAL IT TIS VALIAD HAHAHHAH")
+    print("Triangle is REAL IT IS VALID HAHAHHAH")
 
 # Checking whether a triangle is Equilateral, Isosceles or Scalene based on its angles
 if triAngle1 + triAngle3 + triAngle2 == 180:
     if triAngle1 == triAngle2 == triAngle3:
         print("Triangle is equalateral")
-    elif triAngle1 != triAngle2 and triAngle1 != triAngle3 and triAngle2 != triAngle3:
-        print("Trianle is a scaline triangle")
-    elif triAngle1 == 90 ^ triAngle2 == 90 ^ triAngle3 == 90:
+    elif triAngle1 == 90 or triAngle2 == 90 or triAngle3 == 90:
         print("Your angle is a right angle triangle!")
     elif triAngle1 == triAngle2 or triAngle1 == triAngle3 or triAngle3 ==triAngle2:
         print("Triangle is Isosceles")
+    elif triAngle1 != triAngle2 and triAngle1 != triAngle3 and triAngle2 != triAngle3:
+        print("Trianle is a scaline triangle")
 else:
     print("These angles do NOT PRODUCE A TRIANGLE")
 
@@ -75,6 +75,8 @@ else:
 intToWords = int(input("Please enter number to see spelling: "))
 if intToWords < 0 or intToWords > 9:
     print(" THAT IS NOT A DIGIT. IT IS MULTIPLE DIGITS >:((")
+elif intToWords == 0:
+    print("Zero")
 elif intToWords == 1:
     print("One")
 elif intToWords == 2:
